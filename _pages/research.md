@@ -195,25 +195,25 @@ author_profile: true
   <div class="home-card-grid">
     <article class="home-card home-card--publication">
       <p class="home-card__kicker">Motion Planning</p>
-      <h3 class="home-card__title"><a href="/publication/2025-07-01-online-risk-bounded-local-planning/">Online Risk-Bounded Graph-Based Local Planning for Autonomous Driving with Theoretical Guarantees</a></h3>
+      <h3 class="home-card__title"><a href="/publication/2025-07-01-online-risk-bounded-local-planning">Online Risk-Bounded Graph-Based Local Planning for Autonomous Driving with Theoretical Guarantees</a></h3>
       <p>Develops a real-time local planner with explicit risk bounds and theoretical guarantees for autonomous driving.</p>
     </article>
 
     <article class="home-card home-card--publication">
       <p class="home-card__kicker">Transportation Systems</p>
-      <h3 class="home-card__title"><a href="/publication/2025-01-01-multiple-intelligent-control/">Multiple Intelligent Control Strategies for Travel-Time Reduction of Connected Emergency Vehicles</a></h3>
+      <h3 class="home-card__title"><a href="/publication/2025-01-01-multiple-intelligent-control">Multiple Intelligent Control Strategies for Travel-Time Reduction of Connected Emergency Vehicles</a></h3>
       <p>Presents intelligent control strategies for connected emergency vehicles using path planning and signal intervention.</p>
     </article>
 
     <article class="home-card home-card--publication">
       <p class="home-card__kicker">Prediction and Survey</p>
-      <h3 class="home-card__title"><a href="/publication/2026-01-01-trajectory-prediction/">Trajectory Prediction for Autonomous Driving: Progress, Limitations, and Future Directions</a></h3>
+      <h3 class="home-card__title"><a href="/publication/2026-01-01-trajectory-prediction">Trajectory Prediction for Autonomous Driving: Progress, Limitations, and Future Directions</a></h3>
       <p>Surveys recent trajectory-prediction methods and maps the field’s unresolved technical gaps.</p>
     </article>
 
     <article class="home-card home-card--publication">
       <p class="home-card__kicker">Datasets</p>
-      <h3 class="home-card__title"><a href="/publication/2025-02-01-emt-benchmark-dataset/">EMT: A Visual Multi-Task Benchmark Dataset for Autonomous Driving in the Arab Gulf Region</a></h3>
+      <h3 class="home-card__title"><a href="/publication/2025-02-01-emt-benchmark-dataset">EMT: A Visual Multi-Task Benchmark Dataset for Autonomous Driving in the Arab Gulf Region</a></h3>
       <p>Introduces a benchmark dataset tailored to multi-task autonomous-driving research and evaluation.</p>
     </article>
   </div>

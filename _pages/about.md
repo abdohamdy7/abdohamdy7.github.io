@@ -107,25 +107,25 @@ redirect_from:
   <div class="home-card-grid">
     <article class="home-card home-card--publication">
       <p class="home-card__kicker">ICRA 2025</p>
-      <h3 class="home-card__title"><a href="/publication/2025-07-01-online-risk-bounded-local-planning/">Online Risk-Bounded Graph-Based Local Planning for Autonomous Driving with Theoretical Guarantees</a></h3>
+      <h3 class="home-card__title"><a href="/publication/2025-07-01-online-risk-bounded-local-planning">Online Risk-Bounded Graph-Based Local Planning for Autonomous Driving with Theoretical Guarantees</a></h3>
       <p>Introduces an online graph-based local planner with explicit risk bounds for autonomous driving in uncertain traffic environments.</p>
     </article>
 
     <article class="home-card home-card--publication">
       <p class="home-card__kicker">Information Fusion</p>
-      <h3 class="home-card__title"><a href="/publication/2026-01-01-trajectory-prediction/">Trajectory Prediction for Autonomous Driving: Progress, Limitations, and Future Directions</a></h3>
+      <h3 class="home-card__title"><a href="/publication/2026-01-01-trajectory-prediction">Trajectory Prediction for Autonomous Driving: Progress, Limitations, and Future Directions</a></h3>
       <p>Surveys the trajectory-prediction landscape, identifies major limitations, and outlines open directions for robust real-world forecasting.</p>
     </article>
 
     <article class="home-card home-card--publication">
       <p class="home-card__kicker">IEEE T-ITS</p>
-      <h3 class="home-card__title"><a href="/publication/2025-01-01-multiple-intelligent-control/">Multiple Intelligent Control Strategies for Travel-Time Reduction of Connected Emergency Vehicles</a></h3>
+      <h3 class="home-card__title"><a href="/publication/2025-01-01-multiple-intelligent-control">Multiple Intelligent Control Strategies for Travel-Time Reduction of Connected Emergency Vehicles</a></h3>
       <p>Develops intelligent control strategies for connected emergency vehicles to reduce travel time and improve network responsiveness.</p>
     </article>
 
     <article class="home-card home-card--publication">
       <p class="home-card__kicker">Dataset and Benchmarking</p>
-      <h3 class="home-card__title"><a href="/publication/2025-02-01-emt-benchmark-dataset/">EMT: A Visual Multi-Task Benchmark Dataset for Autonomous Driving in the Arab Gulf Region</a></h3>
+      <h3 class="home-card__title"><a href="/publication/2025-02-01-emt-benchmark-dataset">EMT: A Visual Multi-Task Benchmark Dataset for Autonomous Driving in the Arab Gulf Region</a></h3>
       <p>Presents a benchmark dataset tailored to multiple perception and scene-understanding tasks for autonomous driving research.</p>
     </article>
   </div>
